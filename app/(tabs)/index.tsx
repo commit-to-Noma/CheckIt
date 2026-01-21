@@ -1,7 +1,6 @@
-import { View, Button } from 'react-native';
 import { useState } from 'react';
-import LearnScreen from '../screens/LearnScreen';
-import PracticeScreen from '../screens/PracticeScreen'; // keep this if you plan to use it
+import { Button, View } from 'react-native';
+import LearnScreen from '../../screens/LearnScreen';
 
 export default function Main() {
   const [mode, setMode] = useState<'learn' | null>(null);
